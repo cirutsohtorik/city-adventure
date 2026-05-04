@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="zaxd:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/zaxd_jar</output-path>
+    <root id="archive" name="zaxd.jar">
+      <element id="module-output" name="zaxd" />
+    </root>
+  </artifact>
+</component>
